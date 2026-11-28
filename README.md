@@ -1,6 +1,8 @@
 # Operation Silent Breach
 
-Independent simulated enterprise SOC case study by Jarrel Burnley (CompTIA Security+), November 2026. Built in Splunk Enterprise; not production employment.
+Operation Silent Breach is a self-directed cybersecurity portfolio project in which I built, configured, and operated a simulated enterprise Security Operations Center using Splunk Enterprise.
+
+I implemented centralized security monitoring, telemetry ingestion, persistent alert management, incident investigation, and detection engineering workflows.
 
 ## Results
 
