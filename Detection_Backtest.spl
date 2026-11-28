@@ -1,0 +1,5 @@
+index=soc_lab source="silent_breach_edr.csv"
+| join type=left process_guid [ search index=soc_lab source="silent_breach_sysmon.csv" image="powershell.exe" command_line=* | fields process_guid command_line ]
+| eval tuning_result=if(image="powershell.exe" AND parent_image="services.exe" AND command_line="powershell.exe -File C:\\IT\\Inventory.ps1", "Suppression Candidate", "Retain Alert")
+| lookup soc_alert_management.csv record_id OUTPUT disposition
+| stats count by tuning_result disposition

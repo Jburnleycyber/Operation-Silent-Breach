@@ -1,0 +1,26 @@
+timestamp,record_id,user,workstation,src_ip,process_guid,image,parent_image,detection,severity,action,status,related_record_id
+2026-11-23T02:10:14+00:00,EDR-00001,employee090,WS-095,10.20.1.96,c1bac834-caec-1d2d-63a7-bc90da7f624b,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00267
+2026-11-23T02:17:19+00:00,EDR-00002,employee018,WS-023,10.20.1.24,474a493b-3ced-df2d-839f-bc501223b513,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00277
+2026-11-23T02:30:07+00:00,EDR-00003,employee121,WS-126,10.20.1.127,b43bf88c-c6f4-3468-8d78-e1c84f4ff145,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00297
+2026-11-23T02:37:29+00:00,EDR-00004,employee140,WS-145,10.20.1.146,6e068097-25e9-7977-8d72-48e2951f58d0,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00311
+2026-11-23T06:58:54+00:00,EDR-00005,employee047,WS-052,10.20.1.53,6e2c219a-b50f-2f5c-2d6a-cdd45aeb90f6,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00831
+2026-11-23T07:51:38+00:00,EDR-00006,employee164,WS-169,10.20.1.170,8b7fa47e-adc5-efc7-a07b-f99be08c82ea,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-00949
+2026-11-23T08:47:37+00:00,EDR-00007,employee017,WS-022,10.20.1.23,2b056167-6a47-8ddf-c1ee-cd7a2428185a,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-01065
+2026-11-23T09:16:51+00:00,EDR-00008,employee183,WS-188,10.20.1.189,e1bb7399-c7c4-32a0-c3af-3d93c0476d80,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-01141
+2026-11-23T11:07:17+00:00,EDR-00009,employee243,WS-248,10.20.1.249,ebfdb100-4034-9202-f34e-5ba1dc07605e,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-01401
+2026-11-23T16:25:02+00:00,EDR-00010,employee195,WS-200,10.20.1.201,80e9b300-4471-9067-e5de-f08e5a4b4fdb,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02055
+2026-11-23T18:01:33+00:00,EDR-00011,employee193,WS-198,10.20.1.199,7321a8b2-0840-405a-ffd2-f491dff389aa,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02233
+2026-11-23T18:06:40+00:00,EDR-00012,employee250,WS-255,10.20.2.2,53133ea1-0c3c-900f-c8a1-34aa722d8397,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02249
+2026-11-23T18:25:37+00:00,EDR-00013,employee181,WS-186,10.20.1.187,927a72df-f89c-ad3f-0ea6-6dbfa011b8d8,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02285
+2026-11-23T19:08:10+00:00,EDR-00014,employee023,WS-028,10.20.1.29,eb55920d-81d2-31cb-66bd-5d4279810edf,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02361
+2026-11-23T20:39:10+00:00,EDR-00015,employee130,WS-135,10.20.1.136,4eb18c88-43b6-3613-a89f-5f9de12def58,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02565
+2026-11-23T23:11:33+00:00,EDR-00016,employee141,WS-146,10.20.1.147,cdd3214c-b450-8610-f17a-a7a9243d116d,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-02899
+2026-11-24T09:41:37+00:00,EDR-00017,employee032,WS-037,10.20.1.38,0265a223-71cf-d772-3167-d947efadf069,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-04217
+2026-11-24T10:20:55+00:00,EDR-00018,employee171,WS-176,10.20.1.177,1e0724a8-c28f-d8cb-8018-95364d747649,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-04280
+2026-11-24T11:06:05+00:00,EDR-00019,j.mitchell,WS-002,10.20.1.3,ef69e085-8c87-1a3a-b67a-f865cfc3845b,powershell.exe,explorer.exe,PowerShell script execution,medium,observed,new,SYS-04389
+2026-11-24T12:21:20+00:00,EDR-00020,employee070,WS-075,10.20.1.76,e830257d-cf8b-4eb2-43f1-5176eed15809,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-04576
+2026-11-24T16:09:12+00:00,EDR-00021,employee200,WS-205,10.20.1.206,86df42bd-3e84-455f-a755-3468de74e122,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-05036
+2026-11-24T20:14:48+00:00,EDR-00022,employee194,WS-199,10.20.1.200,e5de9e28-53ba-140f-321e-246255a0db97,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-05510
+2026-11-24T21:32:03+00:00,EDR-00023,employee223,WS-228,10.20.1.229,9be578c7-81f6-31d4-a392-31a7d777a477,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-05662
+2026-11-24T23:43:24+00:00,EDR-00024,employee091,WS-096,10.20.1.97,af35fbc0-e105-7ec8-ebf3-ef9939d38f2b,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-05960
+2026-11-24T23:45:01+00:00,EDR-00025,employee222,WS-227,10.20.1.228,5e368127-cca1-b45c-1fdd-980a45f18619,powershell.exe,services.exe,PowerShell script execution,medium,observed,new,SYS-05968
