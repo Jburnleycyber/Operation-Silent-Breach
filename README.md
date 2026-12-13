@@ -21,7 +21,43 @@ I implemented centralized security monitoring, telemetry ingestion, persistent a
 
 [Read the full case study](Operation_Silent_Breach_Portfolio.pdf).
 
-![SOC dashboard](Evidence/SOC_01_Dashboard_overview.png)
+## Illustrated walkthrough
+
+### 1. Build the monitoring and triage view
+
+I brought six simulated sources into Splunk and built a dashboard to track alert status and disposition. This gave me one place to review and hand off the same cases.
+
+![Splunk SOC monitoring dashboard](./Evidence/SOC_01_Dashboard_overview.png)
+
+### 2. Separate routine behavior from suspicious activity
+
+I compared alerts with known activity and documented why they could be closed. The final register recorded 24 false positives and one true positive out of 25 investigated alerts.
+
+![Final alert dispositions](./Evidence/QA_01_Dispositions.png)
+
+### 3. Correlate evidence before escalating
+
+For the outlier, I connected repeated VPN failures followed by a success with unusual PowerShell activity and network telemetry. The sequence warranted escalation for suspected credential compromise; it did not prove successful exfiltration.
+
+![Authentication events reviewed during the investigation](./Evidence/TP_02A%20-%20Failed%20Logins%20and%20Successful%20Authentication.png)
+
+![Endpoint activity reviewed during the investigation](./Evidence/TP_03%20-%20Suspicious%20PowerShell%20Execution.png)
+
+### 4. Document the handoff
+
+I captured the evidence, timeline, and recommended next actions so a responder could pick up the case without reconstructing the investigation from scratch.
+
+![Incident escalation and documentation](./Evidence/TP_09%20-%20Incident%20Escalation%20and%20Documentation.png)
+
+### 5. Test the tuning against known outcomes
+
+I backtested the tuning against the historical lab alerts and ran six synthetic checks. It would have suppressed 24 of the 25 historical alerts while retaining the one known true positive. That is a lab result, not a production performance claim.
+
+![Historical Splunk backtest](./Evidence/DE_05_Backtest.png)
+
+![Known true positive retained](./Evidence/DE_06_Retained_incident.png)
+
+![Six synthetic edge-case tests](./Evidence/DE_07_Edge_cases.png)
 
 ## Repository contents
 
